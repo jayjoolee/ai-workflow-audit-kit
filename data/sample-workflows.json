@@ -1,0 +1,193 @@
+{
+  "context": {
+    "organization": "Synthetic enterprise enablement team",
+    "scope": "Knowledge-work workflows with recurring reports, workshops, and post-program follow-up",
+    "note": "All examples are fictional and safe for public demonstration. No company data is included."
+  },
+  "workflows": [
+    {
+      "id": "monthly-leadership-insights",
+      "name": "Monthly Leadership Insight Report",
+      "business_goal": "Give executives a concise view of leadership-program signals, risks, and next actions.",
+      "current_baseline": {
+        "cycle_time_hours": 22,
+        "handoffs": 5,
+        "rework_rate_percent": 18,
+        "stakeholder_satisfaction": 3.8
+      },
+      "stakeholders": [
+        {
+          "role": "Executive sponsor",
+          "need": "Fast readout with clear implications and decision points."
+        },
+        {
+          "role": "Program owner",
+          "need": "Less manual synthesis and fewer formatting cycles."
+        },
+        {
+          "role": "HR business partner",
+          "need": "Reusable findings by division and leader segment."
+        }
+      ],
+      "constraints": [
+        "Do not expose personally identifiable feedback in shared outputs.",
+        "Keep human approval before executive distribution.",
+        "Separate observed facts from interpretation."
+      ],
+      "current_steps": [
+        {
+          "name": "Collect raw inputs",
+          "owner": "Program owner",
+          "inputs": ["Survey exports", "Facilitator notes", "Attendance list"],
+          "tools": ["Spreadsheet", "Shared drive", "Email"],
+          "pain_points": ["Inputs arrive in inconsistent formats", "Manual file chasing"],
+          "frequency": "monthly",
+          "time_hours": 4,
+          "repeatability": 4,
+          "human_judgment": 2,
+          "data_sensitivity": 3
+        },
+        {
+          "name": "Normalize and segment feedback",
+          "owner": "Program analyst",
+          "inputs": ["Survey exports", "Division metadata"],
+          "tools": ["Spreadsheet"],
+          "pain_points": ["Manual cleaning", "Repeated grouping logic"],
+          "frequency": "monthly",
+          "time_hours": 5,
+          "repeatability": 5,
+          "human_judgment": 2,
+          "data_sensitivity": 3
+        },
+        {
+          "name": "Draft insight narrative",
+          "owner": "Program owner",
+          "inputs": ["Cleaned feedback", "Previous reports", "Strategic priorities"],
+          "tools": ["Slides", "Docs"],
+          "pain_points": ["Blank-page drafting", "Tone changes by audience"],
+          "frequency": "monthly",
+          "time_hours": 7,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3
+        },
+        {
+          "name": "Review risks and recommendations",
+          "owner": "Senior reviewer",
+          "inputs": ["Draft narrative", "Sensitive comments", "Organizational context"],
+          "tools": ["Docs", "Meeting"],
+          "pain_points": ["Subtle wording risks", "Need to avoid over-claiming"],
+          "frequency": "monthly",
+          "time_hours": 3,
+          "repeatability": 2,
+          "human_judgment": 5,
+          "data_sensitivity": 4
+        },
+        {
+          "name": "Publish executive version",
+          "owner": "Program owner",
+          "inputs": ["Approved narrative", "Charts", "Action list"],
+          "tools": ["Slides", "Email"],
+          "pain_points": ["Last-mile formatting", "Version control"],
+          "frequency": "monthly",
+          "time_hours": 3,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 2
+        }
+      ]
+    },
+    {
+      "id": "ai-enablement-workshop-rollout",
+      "name": "AI Enablement Workshop Rollout",
+      "business_goal": "Help managers redesign recurring work with AI while maintaining accountability and review discipline.",
+      "current_baseline": {
+        "cycle_time_hours": 35,
+        "handoffs": 7,
+        "rework_rate_percent": 22,
+        "stakeholder_satisfaction": 4.1
+      },
+      "stakeholders": [
+        {
+          "role": "Business leader",
+          "need": "Visible behavior change after the workshop."
+        },
+        {
+          "role": "Workshop facilitator",
+          "need": "Reusable activities and examples across cohorts."
+        },
+        {
+          "role": "Participants",
+          "need": "Concrete AI use cases they can apply without policy confusion."
+        }
+      ],
+      "constraints": [
+        "Use only approved tools and non-sensitive examples during practice.",
+        "Make human accountability explicit for final outputs.",
+        "Track adoption after the workshop, not only satisfaction."
+      ],
+      "current_steps": [
+        {
+          "name": "Identify participant pain points",
+          "owner": "Facilitator",
+          "inputs": ["Pre-survey", "Leader interviews"],
+          "tools": ["Survey tool", "Docs"],
+          "pain_points": ["Low response depth", "Examples too generic"],
+          "frequency": "per cohort",
+          "time_hours": 5,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3
+        },
+        {
+          "name": "Customize use-case exercises",
+          "owner": "Instructional designer",
+          "inputs": ["Pain points", "Policy constraints", "Sample workflows"],
+          "tools": ["Slides", "Docs"],
+          "pain_points": ["Heavy manual rewriting", "Hard to balance relevance and safety"],
+          "frequency": "per cohort",
+          "time_hours": 8,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 2
+        },
+        {
+          "name": "Run workshop and capture action plans",
+          "owner": "Facilitator",
+          "inputs": ["Workshop deck", "Action-plan template"],
+          "tools": ["Workshop room", "Shared document"],
+          "pain_points": ["Uneven output quality", "Hard to compare action plans"],
+          "frequency": "per cohort",
+          "time_hours": 8,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 2
+        },
+        {
+          "name": "Follow up on adoption",
+          "owner": "Program owner",
+          "inputs": ["Action plans", "Pulse survey", "Manager check-in"],
+          "tools": ["Spreadsheet", "Email", "Survey tool"],
+          "pain_points": ["Follow-up often slips", "Impact evidence is anecdotal"],
+          "frequency": "monthly",
+          "time_hours": 10,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 3
+        },
+        {
+          "name": "Report value realized",
+          "owner": "Program owner",
+          "inputs": ["Adoption data", "Selected stories", "Baseline assumptions"],
+          "tools": ["Slides", "Docs"],
+          "pain_points": ["Hard to separate activity from impact", "Manual story synthesis"],
+          "frequency": "quarterly",
+          "time_hours": 4,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3
+        }
+      ]
+    }
+  ]
+}

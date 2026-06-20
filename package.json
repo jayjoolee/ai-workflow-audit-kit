@@ -1,0 +1,24 @@
+{
+  "name": "ai-workflow-audit-kit",
+  "version": "0.1.0",
+  "description": "A lightweight toolkit for mapping enterprise workflows into AI use cases, risks, and adoption KPIs.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "audit": "node src/index.js data/sample-workflows.json examples/sample-audit.md",
+    "audit:json": "node src/index.js data/sample-workflows.json examples/sample-audit.json --json",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-adoption",
+    "workflow-transformation",
+    "enterprise-ai",
+    "ai-success",
+    "human-in-the-loop"
+  ],
+  "author": "Jay Lee",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

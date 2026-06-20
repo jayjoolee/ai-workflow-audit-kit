@@ -1,0 +1,667 @@
+{
+  "context": {
+    "organization": "Synthetic enterprise enablement team",
+    "scope": "Knowledge-work workflows with recurring reports, workshops, and post-program follow-up",
+    "note": "All examples are fictional and safe for public demonstration. No company data is included."
+  },
+  "generated_at": "2026-06-20T04:56:12.067Z",
+  "audits": [
+    {
+      "id": "monthly-leadership-insights",
+      "name": "Monthly Leadership Insight Report",
+      "business_goal": "Give executives a concise view of leadership-program signals, risks, and next actions.",
+      "baseline": {
+        "cycle_time_hours": 22,
+        "handoffs": 5,
+        "rework_rate_percent": 18,
+        "stakeholder_satisfaction": 3.8
+      },
+      "stakeholders": [
+        {
+          "role": "Executive sponsor",
+          "need": "Fast readout with clear implications and decision points."
+        },
+        {
+          "role": "Program owner",
+          "need": "Less manual synthesis and fewer formatting cycles."
+        },
+        {
+          "role": "HR business partner",
+          "need": "Reusable findings by division and leader segment."
+        }
+      ],
+      "constraints": [
+        "Do not expose personally identifiable feedback in shared outputs.",
+        "Keep human approval before executive distribution.",
+        "Separate observed facts from interpretation."
+      ],
+      "workflow_map": [
+        {
+          "step_number": 1,
+          "name": "Collect raw inputs",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Survey exports",
+            "Facilitator notes",
+            "Attendance list"
+          ],
+          "tools": [
+            "Spreadsheet",
+            "Shared drive",
+            "Email"
+          ],
+          "pain_points": [
+            "Inputs arrive in inconsistent formats",
+            "Manual file chasing"
+          ],
+          "time_hours": 4,
+          "repeatability": 4,
+          "human_judgment": 2,
+          "data_sensitivity": 3,
+          "ai_fit_score": 70,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Structured extraction and normalization",
+          "human_review": "Reviewer checks redaction and source handling"
+        },
+        {
+          "step_number": 2,
+          "name": "Normalize and segment feedback",
+          "owner": "Program analyst",
+          "frequency": "monthly",
+          "inputs": [
+            "Survey exports",
+            "Division metadata"
+          ],
+          "tools": [
+            "Spreadsheet"
+          ],
+          "pain_points": [
+            "Manual cleaning",
+            "Repeated grouping logic"
+          ],
+          "time_hours": 5,
+          "repeatability": 5,
+          "human_judgment": 2,
+          "data_sensitivity": 3,
+          "ai_fit_score": 78,
+          "ai_fit_label": "high",
+          "recommendation": "Automate or augment first",
+          "suggested_ai_pattern": "Structured extraction and normalization",
+          "human_review": "Reviewer checks redaction and source handling"
+        },
+        {
+          "step_number": 3,
+          "name": "Draft insight narrative",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Cleaned feedback",
+            "Previous reports",
+            "Strategic priorities"
+          ],
+          "tools": [
+            "Slides",
+            "Docs"
+          ],
+          "pain_points": [
+            "Blank-page drafting",
+            "Tone changes by audience"
+          ],
+          "time_hours": 7,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3,
+          "ai_fit_score": 60,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Draft generation with human approval",
+          "human_review": "Named owner approves interpretation and recommendation"
+        },
+        {
+          "step_number": 4,
+          "name": "Review risks and recommendations",
+          "owner": "Senior reviewer",
+          "frequency": "monthly",
+          "inputs": [
+            "Draft narrative",
+            "Sensitive comments",
+            "Organizational context"
+          ],
+          "tools": [
+            "Docs",
+            "Meeting"
+          ],
+          "pain_points": [
+            "Subtle wording risks",
+            "Need to avoid over-claiming"
+          ],
+          "time_hours": 3,
+          "repeatability": 2,
+          "human_judgment": 5,
+          "data_sensitivity": 4,
+          "ai_fit_score": 37,
+          "ai_fit_label": "low",
+          "recommendation": "Keep human-led; use AI only as support",
+          "suggested_ai_pattern": "Human-led decision support",
+          "human_review": "Mandatory senior review before output leaves the team"
+        },
+        {
+          "step_number": 5,
+          "name": "Publish executive version",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Approved narrative",
+            "Charts",
+            "Action list"
+          ],
+          "tools": [
+            "Slides",
+            "Email"
+          ],
+          "pain_points": [
+            "Last-mile formatting",
+            "Version control"
+          ],
+          "time_hours": 3,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 2,
+          "ai_fit_score": 67,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Draft generation with human approval",
+          "human_review": "Spot check before reuse"
+        }
+      ],
+      "ai_candidates": [
+        {
+          "step_number": 2,
+          "name": "Normalize and segment feedback",
+          "owner": "Program analyst",
+          "frequency": "monthly",
+          "inputs": [
+            "Survey exports",
+            "Division metadata"
+          ],
+          "tools": [
+            "Spreadsheet"
+          ],
+          "pain_points": [
+            "Manual cleaning",
+            "Repeated grouping logic"
+          ],
+          "time_hours": 5,
+          "repeatability": 5,
+          "human_judgment": 2,
+          "data_sensitivity": 3,
+          "ai_fit_score": 78,
+          "ai_fit_label": "high",
+          "recommendation": "Automate or augment first",
+          "suggested_ai_pattern": "Structured extraction and normalization",
+          "human_review": "Reviewer checks redaction and source handling"
+        },
+        {
+          "step_number": 1,
+          "name": "Collect raw inputs",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Survey exports",
+            "Facilitator notes",
+            "Attendance list"
+          ],
+          "tools": [
+            "Spreadsheet",
+            "Shared drive",
+            "Email"
+          ],
+          "pain_points": [
+            "Inputs arrive in inconsistent formats",
+            "Manual file chasing"
+          ],
+          "time_hours": 4,
+          "repeatability": 4,
+          "human_judgment": 2,
+          "data_sensitivity": 3,
+          "ai_fit_score": 70,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Structured extraction and normalization",
+          "human_review": "Reviewer checks redaction and source handling"
+        },
+        {
+          "step_number": 5,
+          "name": "Publish executive version",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Approved narrative",
+            "Charts",
+            "Action list"
+          ],
+          "tools": [
+            "Slides",
+            "Email"
+          ],
+          "pain_points": [
+            "Last-mile formatting",
+            "Version control"
+          ],
+          "time_hours": 3,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 2,
+          "ai_fit_score": 67,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Draft generation with human approval",
+          "human_review": "Spot check before reuse"
+        },
+        {
+          "step_number": 3,
+          "name": "Draft insight narrative",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Cleaned feedback",
+            "Previous reports",
+            "Strategic priorities"
+          ],
+          "tools": [
+            "Slides",
+            "Docs"
+          ],
+          "pain_points": [
+            "Blank-page drafting",
+            "Tone changes by audience"
+          ],
+          "time_hours": 7,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3,
+          "ai_fit_score": 60,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Draft generation with human approval",
+          "human_review": "Named owner approves interpretation and recommendation"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "Sensitive-data exposure",
+          "guardrail": "Use synthetic or approved data for pilots; redact personal feedback before model processing."
+        },
+        {
+          "risk": "Over-automation of judgment",
+          "guardrail": "Require named human owners for interpretation, recommendation, and final distribution."
+        },
+        {
+          "risk": "Fast prototype without adoption discipline",
+          "guardrail": "Define baseline, target users, pilot group, support model, and rollback path before rollout."
+        },
+        {
+          "risk": "Activity mistaken for business value",
+          "guardrail": "Measure cycle time, quality, adoption depth, and decision usefulness, not only usage counts."
+        },
+        {
+          "risk": "Unclear stakeholder alignment",
+          "guardrail": "Validate the roadmap with Executive sponsor, Program owner, HR business partner before scaling."
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Cycle-time reduction",
+          "definition": "Target a 30% reduction after piloting the top candidates."
+        },
+        {
+          "metric": "First-pass quality",
+          "definition": "Track reviewer edits per output and whether facts, interpretation, and recommendations are clearly separated."
+        },
+        {
+          "metric": "Adoption depth",
+          "definition": "Measure the share of target users who reuse the AI-supported workflow at least twice, not just workshop attendance."
+        },
+        {
+          "metric": "Human-review compliance",
+          "definition": "Track whether high-judgment or sensitive steps retain explicit human approval before distribution."
+        },
+        {
+          "metric": "Stakeholder usefulness",
+          "definition": "Ask executive and operating stakeholders whether outputs improved decision speed or action clarity."
+        }
+      ],
+      "adoption_roadmap": [
+        {
+          "phase": "Pilot",
+          "action": "Prototype AI support for \"Normalize and segment feedback\" with synthetic data and one accountable owner."
+        },
+        {
+          "phase": "Validate",
+          "action": "Compare baseline vs pilot on cycle time, first-pass quality, and reviewer confidence."
+        },
+        {
+          "phase": "Expand",
+          "action": "Add \"Collect raw inputs\" only after the pilot guardrails are stable."
+        },
+        {
+          "phase": "Institutionalize",
+          "action": "Convert the pilot into a reusable playbook with owner roles, approved inputs, escalation paths, and KPI review cadence."
+        }
+      ]
+    },
+    {
+      "id": "ai-enablement-workshop-rollout",
+      "name": "AI Enablement Workshop Rollout",
+      "business_goal": "Help managers redesign recurring work with AI while maintaining accountability and review discipline.",
+      "baseline": {
+        "cycle_time_hours": 35,
+        "handoffs": 7,
+        "rework_rate_percent": 22,
+        "stakeholder_satisfaction": 4.1
+      },
+      "stakeholders": [
+        {
+          "role": "Business leader",
+          "need": "Visible behavior change after the workshop."
+        },
+        {
+          "role": "Workshop facilitator",
+          "need": "Reusable activities and examples across cohorts."
+        },
+        {
+          "role": "Participants",
+          "need": "Concrete AI use cases they can apply without policy confusion."
+        }
+      ],
+      "constraints": [
+        "Use only approved tools and non-sensitive examples during practice.",
+        "Make human accountability explicit for final outputs.",
+        "Track adoption after the workshop, not only satisfaction."
+      ],
+      "workflow_map": [
+        {
+          "step_number": 1,
+          "name": "Identify participant pain points",
+          "owner": "Facilitator",
+          "frequency": "per cohort",
+          "inputs": [
+            "Pre-survey",
+            "Leader interviews"
+          ],
+          "tools": [
+            "Survey tool",
+            "Docs"
+          ],
+          "pain_points": [
+            "Low response depth",
+            "Examples too generic"
+          ],
+          "time_hours": 5,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3,
+          "ai_fit_score": 56,
+          "ai_fit_label": "low",
+          "recommendation": "Keep human-led; use AI only as support",
+          "suggested_ai_pattern": "Human-led decision support",
+          "human_review": "Named owner approves interpretation and recommendation"
+        },
+        {
+          "step_number": 2,
+          "name": "Customize use-case exercises",
+          "owner": "Instructional designer",
+          "frequency": "per cohort",
+          "inputs": [
+            "Pain points",
+            "Policy constraints",
+            "Sample workflows"
+          ],
+          "tools": [
+            "Slides",
+            "Docs"
+          ],
+          "pain_points": [
+            "Heavy manual rewriting",
+            "Hard to balance relevance and safety"
+          ],
+          "time_hours": 8,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 2,
+          "ai_fit_score": 77,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Personalized exercise generator",
+          "human_review": "Spot check before reuse"
+        },
+        {
+          "step_number": 3,
+          "name": "Run workshop and capture action plans",
+          "owner": "Facilitator",
+          "frequency": "per cohort",
+          "inputs": [
+            "Workshop deck",
+            "Action-plan template"
+          ],
+          "tools": [
+            "Workshop room",
+            "Shared document"
+          ],
+          "pain_points": [
+            "Uneven output quality",
+            "Hard to compare action plans"
+          ],
+          "time_hours": 8,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 2,
+          "ai_fit_score": 66,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Personalized exercise generator",
+          "human_review": "Named owner approves interpretation and recommendation"
+        },
+        {
+          "step_number": 4,
+          "name": "Follow up on adoption",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Action plans",
+            "Pulse survey",
+            "Manager check-in"
+          ],
+          "tools": [
+            "Spreadsheet",
+            "Email",
+            "Survey tool"
+          ],
+          "pain_points": [
+            "Follow-up often slips",
+            "Impact evidence is anecdotal"
+          ],
+          "time_hours": 10,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 3,
+          "ai_fit_score": 73,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Adoption tracker and next-action recommender",
+          "human_review": "Reviewer checks redaction and source handling"
+        },
+        {
+          "step_number": 5,
+          "name": "Report value realized",
+          "owner": "Program owner",
+          "frequency": "quarterly",
+          "inputs": [
+            "Adoption data",
+            "Selected stories",
+            "Baseline assumptions"
+          ],
+          "tools": [
+            "Slides",
+            "Docs"
+          ],
+          "pain_points": [
+            "Hard to separate activity from impact",
+            "Manual story synthesis"
+          ],
+          "time_hours": 4,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 3,
+          "ai_fit_score": 54,
+          "ai_fit_label": "low",
+          "recommendation": "Keep human-led; use AI only as support",
+          "suggested_ai_pattern": "Human-led decision support",
+          "human_review": "Named owner approves interpretation and recommendation"
+        }
+      ],
+      "ai_candidates": [
+        {
+          "step_number": 2,
+          "name": "Customize use-case exercises",
+          "owner": "Instructional designer",
+          "frequency": "per cohort",
+          "inputs": [
+            "Pain points",
+            "Policy constraints",
+            "Sample workflows"
+          ],
+          "tools": [
+            "Slides",
+            "Docs"
+          ],
+          "pain_points": [
+            "Heavy manual rewriting",
+            "Hard to balance relevance and safety"
+          ],
+          "time_hours": 8,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 2,
+          "ai_fit_score": 77,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Personalized exercise generator",
+          "human_review": "Spot check before reuse"
+        },
+        {
+          "step_number": 4,
+          "name": "Follow up on adoption",
+          "owner": "Program owner",
+          "frequency": "monthly",
+          "inputs": [
+            "Action plans",
+            "Pulse survey",
+            "Manager check-in"
+          ],
+          "tools": [
+            "Spreadsheet",
+            "Email",
+            "Survey tool"
+          ],
+          "pain_points": [
+            "Follow-up often slips",
+            "Impact evidence is anecdotal"
+          ],
+          "time_hours": 10,
+          "repeatability": 4,
+          "human_judgment": 3,
+          "data_sensitivity": 3,
+          "ai_fit_score": 73,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Adoption tracker and next-action recommender",
+          "human_review": "Reviewer checks redaction and source handling"
+        },
+        {
+          "step_number": 3,
+          "name": "Run workshop and capture action plans",
+          "owner": "Facilitator",
+          "frequency": "per cohort",
+          "inputs": [
+            "Workshop deck",
+            "Action-plan template"
+          ],
+          "tools": [
+            "Workshop room",
+            "Shared document"
+          ],
+          "pain_points": [
+            "Uneven output quality",
+            "Hard to compare action plans"
+          ],
+          "time_hours": 8,
+          "repeatability": 3,
+          "human_judgment": 4,
+          "data_sensitivity": 2,
+          "ai_fit_score": 66,
+          "ai_fit_label": "medium",
+          "recommendation": "Prototype with human review",
+          "suggested_ai_pattern": "Personalized exercise generator",
+          "human_review": "Named owner approves interpretation and recommendation"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "Over-automation of judgment",
+          "guardrail": "Require named human owners for interpretation, recommendation, and final distribution."
+        },
+        {
+          "risk": "Activity mistaken for business value",
+          "guardrail": "Measure cycle time, quality, adoption depth, and decision usefulness, not only usage counts."
+        },
+        {
+          "risk": "Unclear stakeholder alignment",
+          "guardrail": "Validate the roadmap with Business leader, Workshop facilitator, Participants before scaling."
+        }
+      ],
+      "kpis": [
+        {
+          "metric": "Cycle-time reduction",
+          "definition": "Target a 26% reduction after piloting the top candidates."
+        },
+        {
+          "metric": "First-pass quality",
+          "definition": "Track reviewer edits per output and whether facts, interpretation, and recommendations are clearly separated."
+        },
+        {
+          "metric": "Adoption depth",
+          "definition": "Measure the share of target users who reuse the AI-supported workflow at least twice, not just workshop attendance."
+        },
+        {
+          "metric": "Human-review compliance",
+          "definition": "Track whether high-judgment or sensitive steps retain explicit human approval before distribution."
+        },
+        {
+          "metric": "Stakeholder usefulness",
+          "definition": "Ask executive and operating stakeholders whether outputs improved decision speed or action clarity."
+        }
+      ],
+      "adoption_roadmap": [
+        {
+          "phase": "Pilot",
+          "action": "Prototype AI support for \"Customize use-case exercises\" with synthetic data and one accountable owner."
+        },
+        {
+          "phase": "Validate",
+          "action": "Compare baseline vs pilot on cycle time, first-pass quality, and reviewer confidence."
+        },
+        {
+          "phase": "Expand",
+          "action": "Add \"Follow up on adoption\" only after the pilot guardrails are stable."
+        },
+        {
+          "phase": "Institutionalize",
+          "action": "Convert the pilot into a reusable playbook with owner roles, approved inputs, escalation paths, and KPI review cadence."
+        }
+      ]
+    }
+  ]
+}
