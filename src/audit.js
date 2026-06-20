@@ -105,6 +105,13 @@ export function renderMarkdown(report) {
     lines.push("");
     lines.push(`**Business goal:** ${audit.business_goal}`);
     lines.push("");
+    lines.push("### Executive Summary");
+    lines.push("");
+    lines.push(`- **Top pilot candidate:** ${renderTopCandidate(audit.ai_candidates[0])}`);
+    lines.push(`- **Second candidate:** ${renderTopCandidate(audit.ai_candidates[1])}`);
+    lines.push(`- **Top risks to manage:** ${audit.risks.slice(0, 3).map((risk) => risk.risk).join("; ")}.`);
+    lines.push("- **Boundary:** This report is a pilot-scoping artifact, not a production readiness or compliance assessment.");
+    lines.push("");
     lines.push("### Baseline");
     lines.push("");
     lines.push("| Metric | Current |");
@@ -404,6 +411,11 @@ function renderScoreRationale(step) {
     `pain ${step.score_breakdown.pain_points}`
   ];
   return parts.join(" + ");
+}
+
+function renderTopCandidate(candidate) {
+  if (!candidate) return "No candidate selected; collect better workflow baselines first.";
+  return `${candidate.name} (${candidate.ai_fit_score}, ${candidate.ai_fit_label}) - ${candidate.evidence_to_collect}`;
 }
 
 function toScale(value) {

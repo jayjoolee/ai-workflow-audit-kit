@@ -12,6 +12,13 @@ Generated: 2026-06-20T00:00:00.000Z
 
 **Business goal:** Give executives a concise view of leadership-program signals, risks, and next actions.
 
+### Executive Summary
+
+- **Top pilot candidate:** Normalize and segment feedback (78, high) - input completeness, extraction accuracy, redaction quality, and cycle time
+- **Second candidate:** Collect raw inputs (71, medium) - input completeness, extraction accuracy, redaction quality, and cycle time
+- **Top risks to manage:** Data privacy and sensitive-information exposure; Over-automation of judgment and accountability; Confabulation or factuality error.
+- **Boundary:** This report is a pilot-scoping artifact, not a production readiness or compliance assessment.
+
 ### Baseline
 
 | Metric | Current |
@@ -76,6 +83,13 @@ Generated: 2026-06-20T00:00:00.000Z
 ## AI Enablement Workshop Rollout
 
 **Business goal:** Help managers redesign recurring work with AI while maintaining accountability and review discipline.
+
+### Executive Summary
+
+- **Top pilot candidate:** Customize use-case exercises (77, medium) - cycle time, first-pass quality, reviewer confidence, and escalation frequency
+- **Second candidate:** Follow up on adoption (73, medium) - baseline adoption rate, repeat usage, follow-up completion, and blocker categories
+- **Top risks to manage:** Over-automation of judgment and accountability; Confabulation or factuality error; Prompt-injection or third-party tool risk.
+- **Boundary:** This report is a pilot-scoping artifact, not a production readiness or compliance assessment.
 
 ### Baseline
 
