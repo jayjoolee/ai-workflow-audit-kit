@@ -1,6 +1,6 @@
-# AI Workflow Audit Kit 한국어 Executive Brief
+# 한국어 Executive Brief
 
-이 저장소는 실제 회사 자료 없이, 합성 데이터만으로 기업 AI 도입 전 워크플로우를 진단하는 공개 포트폴리오 키트입니다.
+AI Workflow Audit Kit는 실제 회사 자료 없이, 합성 데이터만으로 기업 AI 도입 전 워크플로우를 진단하는 공개 포트폴리오/워크숍 키트입니다.
 
 ## 핵심 메시지
 

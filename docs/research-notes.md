@@ -100,7 +100,7 @@ References:
 
 - "COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation": https://arxiv.org/html/2605.31264v1
 - colleague.skill repository: https://github.com/titanwings/colleague-skill
-- anti-distill example: https://github.com/leilei926524-tech/anti-distill/blob/master/prompts/diluter_general.md
+- anti-distillation skill example: https://github.com/Orzjh/anti-distillation-skill/blob/main/README_EN.md
 
 ### Security And Governance Orientation
 

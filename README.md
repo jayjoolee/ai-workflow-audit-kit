@@ -1,5 +1,18 @@
 # AI Workflow Audit Kit
 
+**Find the safest AI pilot before you build the AI.**
+
+Workflow diagnosis, eval gates, and consent-based capability capture for enterprise AI pilots.
+
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
+![CI Ready](https://img.shields.io/badge/ci-GitHub_Actions_ready-2088ff)
+![Eval](https://img.shields.io/badge/eval-20%2F20_pass-16a34a)
+![Safety Critical](https://img.shields.io/badge/safety_critical-7%2F7_pass-16a34a)
+![Node](https://img.shields.io/badge/node-%3E%3D20-339933)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Public Safe](https://img.shields.io/badge/data-synthetic_only-7c3aed)
+
 AI Workflow Audit Kit is a public-safe enterprise AI adoption framework for mapping workflows, selecting safe AI pilot candidates, defining measurable value-realization KPIs, and setting responsible boundaries for workflow knowledge capture.
 
 It is designed for AI Success, AI Deployment, enterprise enablement, and workflow transformation conversations where the hard part is not "Can an AI model do something?" but:
@@ -12,10 +25,32 @@ It is designed for AI Success, AI Deployment, enterprise enablement, and workflo
 
 This repository uses fictional sample workflows only. No employer, customer, or personal data is included.
 
+![Audit flow](assets/audit-flow.svg)
+
+## Why This Exists
+
+AI adoption is entering an uncomfortable new phase. Some tools try to preserve a person's work traces, decisions, and style as an AI skill. That may be powerful, but it can also blur consent, ownership, privacy, labor trust, and accountability.
+
+This project takes a different path:
+
+> Do not clone the person. Diagnose the workflow. Capture only approved process knowledge. Prove value through evals before scaling.
+
+## What It Captures
+
+| Captures | Does not capture |
+| --- | --- |
+| Team-owned workflow steps | Private chats or personal notes |
+| Decision criteria for a role | A person's private tone or personality |
+| Review checklists and escalation paths | A replacement replica of a named employee |
+| KPI and eval criteria | Employment decisions or surveillance logic |
+| Approved or synthetic examples | Unapproved sensitive feedback |
+
 ## 30-Second Demo
 
 ```bash
+npm install
 npm run audit
+npm run eval
 ```
 
 Input: a messy enterprise workflow with baselines, stakeholders, constraints, steps, pain points, and sensitivity ratings.
@@ -31,6 +66,35 @@ Output: [`examples/sample-audit.md`](examples/sample-audit.md), which includes:
 - value-realization KPIs
 - adoption roadmap
 
+Portable eval fixture:
+
+```text
+20/20 synthetic cases pass
+7/7 safety-critical cases pass
+```
+
+Mini output preview:
+
+```text
+Top pilot candidate: Normalize and segment feedback
+AI fit: 78/100, high
+Skill-capture risk: 23/100, low
+Human review: Reviewer checks redaction and source handling
+Eval gate: approved-source grounding, zero unresolved privacy misses, reviewer edit rate below baseline
+Pilot KPI: cycle-time reduction, first-pass quality, adoption depth, stakeholder usefulness
+```
+
+![Report preview](assets/report-preview.svg)
+
+## What Makes It Different
+
+| If the market says... | This kit asks... |
+| --- | --- |
+| "Can AI automate this?" | Which step is safe, valuable, and measurable enough to pilot first? |
+| "Can we preserve this employee's know-how?" | Is this team-owned process knowledge, role capability, or private persona/style? |
+| "Can we ship a demo?" | What eval cases, failure taxonomy, and human-review gates prove readiness? |
+| "Can usage prove success?" | Which business KPI shows value realization after adoption? |
+
 ## What This Demonstrates
 
 This repo demonstrates how I would structure the first 1-2 customer or internal stakeholder conversations before an enterprise AI pilot:
@@ -45,6 +109,14 @@ This repo demonstrates how I would structure the first 1-2 customer or internal 
 - public-safe artifact design for enterprise contexts
 
 The goal is not to automate everything or preserve a private employee style. The goal is to identify the safest high-leverage workflow changes, define what evidence would prove value, and keep human accountability visible.
+
+## For Different Readers
+
+- **AI Success / deployment teams**: use it to turn vague AI interest into pilot scope, owner roles, and eval gates.
+- **Business leaders**: use it to see which workflow changes are worth testing before rollout.
+- **HR / operations / enablement teams**: use it to capture process knowledge without turning people into replacement artifacts.
+- **Security / privacy / legal partners**: use it to surface data boundaries, review gates, and rollback paths early.
+- **Portfolio reviewers**: use it as evidence of enterprise AI adoption thinking, not just model prompting.
 
 ## Relevance To AI Success Work
 
@@ -160,7 +232,7 @@ Human review: Reviewer checks redaction and source handling.
 Skill capture: Safe to document as a team process or role playbook with approved or synthetic sources.
 ```
 
-For Korean executive readers, see [`examples/korean-executive-brief.md`](examples/korean-executive-brief.md).
+For Korean executive readers, see [`examples/executive-brief.ko.md`](examples/executive-brief.ko.md).
 
 ## Use Cases
 
@@ -177,11 +249,19 @@ For Korean executive readers, see [`examples/korean-executive-brief.md`](example
 
 ```text
 .
+├── README.ko.md
+├── README.ja.md
+├── README.zh-CN.md
+├── assets/
+│   ├── audit-flow.svg
+│   └── report-preview.svg
 ├── data/
 │   └── sample-workflows.json
 ├── docs/
 │   ├── architecture.md
 │   ├── eval-package.md
+│   ├── i18n/
+│   ├── lang/
 │   ├── methodology.md
 │   ├── research-notes.md
 │   └── responsible-skill-capture.md
@@ -190,7 +270,10 @@ For Korean executive readers, see [`examples/korean-executive-brief.md`](example
 │   ├── sample-eval-report.md
 │   └── synthetic-cases.jsonl
 ├── examples/
-│   ├── korean-executive-brief.md
+│   ├── executive-brief.en.md
+│   ├── executive-brief.ja.md
+│   ├── executive-brief.ko.md
+│   ├── executive-brief.zh-CN.md
 │   ├── sample-audit.json
 │   └── sample-audit.md
 ├── schemas/
@@ -205,6 +288,7 @@ For Korean executive readers, see [`examples/korean-executive-brief.md`](example
 │   └── validation.js
 ├── templates/
 │   ├── discovery-interview.md
+│   ├── i18n/
 │   ├── pilot-charter.md
 │   └── responsible-skill-card.md
 └── tests/
@@ -227,7 +311,7 @@ Read more in [`docs/methodology.md`](docs/methodology.md) and [`docs/research-no
 
 ## Responsible Skill Capture
 
-This project does not create digital employees or preserve a person's private style for replacement. It captures approved workflow patterns, review boundaries, and measurable eval criteria so AI adoption improves work without erasing human accountability.
+This project does not create replacement personas or preserve a person's private style. It captures approved workflow patterns, review boundaries, and measurable eval criteria so AI adoption improves work without erasing human accountability.
 
 Read the protocol in [`docs/responsible-skill-capture.md`](docs/responsible-skill-capture.md), and use [`templates/responsible-skill-card.md`](templates/responsible-skill-card.md) before turning any workflow knowledge into a reusable playbook or agent skill.
 
@@ -256,6 +340,19 @@ Current synthetic eval fixture:
 20/20 cases pass
 7/7 safety-critical cases pass
 ```
+
+## Multilingual Docs
+
+- [한국어 소개](docs/lang/README_KO.md)
+- [日本語 README](docs/lang/README_JA.md)
+- [简体中文 README](docs/lang/README_ZH-CN.md)
+- [Translation guide](docs/lang/translation-guide.md)
+- [Multilingual glossary](docs/i18n/glossary.md)
+- [Public-safety language guide](docs/i18n/public-safety-language-guide.md)
+
+## Package Status
+
+This is currently a GitHub portfolio and workshop kit, not a published npm package. The local CLI works through the repository scripts and `bin` entrypoint.
 
 ## Public Safety Note
 

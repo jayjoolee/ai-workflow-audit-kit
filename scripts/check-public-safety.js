@@ -15,11 +15,33 @@ const blockedPatterns = [
   /\bimpersonate a coworker\b/i,
   /\bbuild a digital employee\b/i,
   /\breplace an employee with an AI version\b/i,
-  /\bcopy an employee'?s private communication style\b/i
+  /\bcopy an employee'?s private communication style\b/i,
+  /AI\s*직원/i,
+  /퇴사자\s*말투\s*복사/i,
+  /특정\s*직원\s*대체/i,
+  /사내\s*메신저\s*학습/i,
+  /직원\s*감시/i,
+  /승진\/평가\s*자동화/i,
+  /デジタル社員/i,
+  /個人の口調を再現/i,
+  /退職者の代替AI/i,
+  /従業員監視/i,
+  /人事評価を自動化/i,
+  /数字员工/i,
+  /复刻某员工/i,
+  /替代某员工/i,
+  /学习私聊/i,
+  /员工监控/i,
+  /自动晋升排名/i
 ];
 
 const ignoreDirs = new Set([".git", "node_modules", "dist", "coverage"]);
-const ignoreFiles = new Set(["package-lock.json", "check-public-safety.js"]);
+const ignoreFiles = new Set([
+  "package-lock.json",
+  "check-public-safety.js",
+  "translation-guide.md",
+  "public-safety-language-guide.md"
+]);
 
 const findings = [];
 await loadLocalDenylist();
