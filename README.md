@@ -6,7 +6,7 @@ Workflow diagnosis, eval gates, and consent-based capability capture for enterpr
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-![CI Ready](https://img.shields.io/badge/ci-GitHub_Actions_ready-2088ff)
+[![CI](https://github.com/jayjoolee/ai-workflow-audit-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/jayjoolee/ai-workflow-audit-kit/actions/workflows/ci.yml)
 ![Eval](https://img.shields.io/badge/eval-20%2F20_pass-16a34a)
 ![Safety Critical](https://img.shields.io/badge/safety_critical-7%2F7_pass-16a34a)
 ![Node](https://img.shields.io/badge/node-%3E%3D20-339933)
