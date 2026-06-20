@@ -1,13 +1,22 @@
 # Methodology
 
-AI Workflow Audit Kit turns an enterprise workflow into four practical artifacts:
+AI Workflow Audit Kit turns an enterprise workflow into five practical artifacts:
 
 1. A workflow map
-2. AI use-case candidates
+2. Safe, sequenced AI pilot candidates
 3. Risk and guardrail recommendations
 4. KPI recommendations for value realization
+5. Adoption roadmap
 
-The kit is intentionally lightweight. It does not claim to estimate AI value with precision. Its job is to make the first customer or internal stakeholder conversation concrete enough to move from "AI ideas" to an adoption roadmap.
+The kit does not claim to estimate AI value with precision. Its job is to make the first customer or internal stakeholder conversation concrete enough to move from "AI ideas" to a pilot scope with human-review boundaries and measurable outcomes.
+
+## Design Principles
+
+- Map the workflow before proposing the tool.
+- Separate automation potential from accountability boundaries.
+- Treat data sensitivity and human judgment as first-class design inputs.
+- Define evidence to collect before scaling a pilot.
+- Use synthetic public examples and keep real enterprise facts private.
 
 ## Scoring Dimensions
 
@@ -20,6 +29,16 @@ Each workflow step is rated on a 1-5 scale:
 - `pain_points`: Qualitative friction points
 
 Higher repeatability and current effort increase AI fit. Higher human judgment and sensitivity lower the automation recommendation and increase the need for human review.
+
+The scoring model is transparent by design:
+
+| Component | Max points | Why it matters |
+| --- | ---: | --- |
+| Repeatability | 30 | AI support is easier to pilot when work follows a stable pattern. |
+| Low judgment load | 25 | Lower judgment steps are safer candidates for automation or augmentation. |
+| Low sensitivity | 20 | Lower sensitivity reduces privacy and governance friction. |
+| Effort | 15 | Time-consuming steps create clearer value-realization opportunities. |
+| Pain points | 10 | Friction indicates where adoption support may matter. |
 
 ## Recommendation Levels
 
@@ -40,6 +59,48 @@ The kit assumes enterprise AI work should separate:
 
 This is why every recommendation includes human-review guidance and value-realization metrics.
 
+The risk language loosely maps to the spirit of NIST AI RMF: map context, measure risks and performance, manage guardrails, and keep governance visible across the workflow.
+
+## NIST AI RMF Crosswalk
+
+This kit is aligned with selected concepts from NIST AI RMF. It is not a compliance assessment, certification tool, or complete RMF implementation.
+
+| NIST AI RMF function | How this kit loosely maps to it |
+| --- | --- |
+| Govern | Stakeholders, owners, public-safety rules, and accountable human-review points are made visible. |
+| Map | Current workflow steps, inputs, tools, constraints, handoffs, and pain points are documented before recommending AI. |
+| Measure | Pilot evaluation metrics and value-realization KPIs are generated before scaling. |
+| Manage | Risks, guardrails, adoption roadmap, escalation paths, and rollback criteria are included in the output. |
+
+The crosswalk is meant to make the conversation more disciplined. It should not be used as evidence of regulatory compliance.
+
+## Human-In-The-Loop Levels
+
+Human review reduces risk only when reviewers have clear criteria, authority, time, and escalation paths. This kit uses three practical review levels:
+
+| Review level | When it appears | Human function |
+| --- | --- | --- |
+| Spot check | Low-sensitivity, lower-judgment steps | Check output quality before reuse. |
+| Named owner approval | Medium-judgment or moderately sensitive steps | Approve interpretation, recommendation, and next action. |
+| Mandatory senior review | High-judgment or high-sensitivity steps | Decide whether the output can leave the team and define escalation if it cannot. |
+
+The review level is not a guarantee of safety. It is a prompt to design the operating model before automating the work.
+
+## Evaluation Philosophy
+
+Generated recommendations should be treated as hypotheses. Before scaling any AI-supported workflow, collect evidence such as:
+
+- cycle-time change
+- reviewer edit rate
+- factual error or correction rate
+- adoption depth and repeat usage
+- human-review compliance
+- stakeholder usefulness
+
+This mirrors the practical eval loop of specifying what good means, measuring against realistic conditions, and improving from observed errors.
+
+Model benchmark performance does not prove workflow value. Pilot evaluation should be task-specific, context-specific, and tied to a business baseline.
+
 ## Public Portfolio Safety
 
 This repository uses synthetic workflows only. For real client or employer work:
@@ -48,3 +109,7 @@ This repository uses synthetic workflows only. For real client or employer work:
 - use synthetic or approved sample data
 - keep confidential baselines out of public repositories
 - publish reusable methods, not internal facts
+
+## Research Notes
+
+See [`research-notes.md`](research-notes.md) for the sources that informed this methodology.

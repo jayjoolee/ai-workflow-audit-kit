@@ -1,0 +1,69 @@
+#!/usr/bin/env node
+import { readdir, readFile } from "node:fs/promises";
+import { join } from "node:path";
+
+const root = new URL("..", import.meta.url).pathname;
+const blockedPatterns = [
+  /\bclient_secret\b/i,
+  /\bapi[_-]?key\b/i,
+  /\baccess[_-]?token\b/i,
+  /\brefresh[_-]?token\b/i,
+  /\bPRIVATE KEY\b/,
+  /\bBEGIN OPENSSH PRIVATE KEY\b/,
+  /\bBEGIN RSA PRIVATE KEY\b/
+];
+
+const ignoreDirs = new Set([".git", "node_modules", "dist", "coverage"]);
+const ignoreFiles = new Set(["package-lock.json", "check-public-safety.js"]);
+
+const findings = [];
+await loadLocalDenylist();
+
+await scan(root);
+
+if (findings.length > 0) {
+  console.error("Potential public-safety issues found:");
+  for (const finding of findings) {
+    console.error(`- ${finding.file}: matched ${finding.pattern}`);
+  }
+  process.exit(1);
+}
+
+console.log("Public-safety scan passed.");
+
+async function scan(dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+
+  for (const entry of entries) {
+    if (entry.isDirectory()) {
+      if (!ignoreDirs.has(entry.name)) {
+        await scan(join(dir, entry.name));
+      }
+      continue;
+    }
+
+    if (!entry.isFile() || ignoreFiles.has(entry.name)) continue;
+
+    const file = join(dir, entry.name);
+    const text = await readFile(file, "utf8").catch(() => "");
+    for (const pattern of blockedPatterns) {
+      if (pattern.test(text)) {
+        findings.push({ file, pattern: pattern.toString() });
+      }
+    }
+  }
+}
+
+async function loadLocalDenylist() {
+  const localPath = join(root, ".public-safety.local.txt");
+  const text = await readFile(localPath, "utf8").catch(() => "");
+  for (const line of text.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    blockedPatterns.push(new RegExp(escapeRegExp(trimmed), "i"));
+  }
+}
+
+function escapeRegExp(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
