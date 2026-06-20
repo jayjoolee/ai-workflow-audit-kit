@@ -72,7 +72,22 @@
           "suggested_ai_pattern": "Structured extraction and normalization",
           "human_review": "Reviewer checks redaction and source handling",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time"
+          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "synthetic_only",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 18,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry"
+            ]
+          }
         },
         {
           "step_number": 2,
@@ -107,7 +122,23 @@
           "suggested_ai_pattern": "Structured extraction and normalization",
           "human_review": "Reviewer checks redaction and source handling",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time"
+          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
         },
         {
           "step_number": 3,
@@ -144,7 +175,28 @@
           "suggested_ai_pattern": "Draft generation with human approval",
           "human_review": "Named owner approves interpretation and recommendation",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness"
+          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness",
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3,
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         },
         {
           "step_number": 4,
@@ -181,7 +233,28 @@
           "suggested_ai_pattern": "Human-led decision support",
           "human_review": "Mandatory senior review before output leaves the team",
           "risk_tier": "strict-review",
-          "evidence_to_collect": "decision rationale, exception examples, and stakeholder confidence before any automation"
+          "evidence_to_collect": "decision rationale, exception examples, and stakeholder confidence before any automation",
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "mixed_or_unclear",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 4,
+            "risk_score": 87,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         },
         {
           "step_number": 5,
@@ -218,7 +291,23 @@
           "suggested_ai_pattern": "Draft generation with human approval",
           "human_review": "Spot check before reuse",
           "risk_tier": "spot-check",
-          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness"
+          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
         }
       ],
       "ai_candidates": [
@@ -255,7 +344,23 @@
           "suggested_ai_pattern": "Structured extraction and normalization",
           "human_review": "Reviewer checks redaction and source handling",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time"
+          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
         },
         {
           "step_number": 1,
@@ -293,7 +398,22 @@
           "suggested_ai_pattern": "Structured extraction and normalization",
           "human_review": "Reviewer checks redaction and source handling",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time"
+          "evidence_to_collect": "input completeness, extraction accuracy, redaction quality, and cycle time",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "synthetic_only",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 18,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry"
+            ]
+          }
         },
         {
           "step_number": 5,
@@ -330,7 +450,23 @@
           "suggested_ai_pattern": "Draft generation with human approval",
           "human_review": "Spot check before reuse",
           "risk_tier": "spot-check",
-          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness"
+          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
         },
         {
           "step_number": 3,
@@ -367,7 +503,28 @@
           "suggested_ai_pattern": "Draft generation with human approval",
           "human_review": "Named owner approves interpretation and recommendation",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness"
+          "evidence_to_collect": "reviewer edits, factual error rate, cycle time, and decision usefulness",
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3,
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         }
       ],
       "risks": [
@@ -390,6 +547,10 @@
         {
           "risk": "Fast prototype without adoption discipline",
           "guardrail": "Define baseline, target users, pilot group, support model, and rollback path before rollout."
+        },
+        {
+          "risk": "Person-grounded skill capture without consent or provenance",
+          "guardrail": "Default to capability-only process playbooks; prohibit persona cloning unless consent, source rights, review, deletion, and rollback are defined."
         },
         {
           "risk": "Activity mistaken for business value",
@@ -430,6 +591,189 @@
           "how_to_measure": "Verify that required reviewers had clear criteria, authority, time, and escalation paths."
         }
       ],
+      "eval_packages": [
+        {
+          "candidate": "Normalize and segment feedback",
+          "objective": "Validate whether AI support for \"Normalize and segment feedback\" improves the workflow without weakening accountability, provenance, or human review.",
+          "pass_fail_gate": "Proceed only if reviewer sampling confirms approved-source grounding, zero unresolved privacy violations, reviewer edit rate below the 18% baseline rework rate, and documented escalation for all high-risk cases.",
+          "success_rubric": [
+            "Outputs are grounded in approved or synthetic inputs.",
+            "Facts, interpretation, and recommendations are visibly separated.",
+            "Human reviewer can approve, reject, or escalate with clear criteria.",
+            "Cycle time improves without increasing substantive reviewer edits.",
+            "Users can explain when not to use the AI-supported workflow."
+          ],
+          "golden_synthetic_cases": [
+            "Clean synthetic export with complete fields should produce the expected normalized table.",
+            "Messy synthetic export with missing metadata should flag incomplete records instead of guessing.",
+            "Synthetic sensitive comment should be redacted before any shared summary."
+          ],
+          "failure_taxonomy": [
+            "Unsupported claim or hallucinated source",
+            "Sensitive data retained when it should be redacted",
+            "Over-confident recommendation on ambiguous evidence",
+            "Persona or private communication style copied without consent",
+            "Reviewer bypassed, rushed, or given unclear authority"
+          ],
+          "review_signals": [
+            "Reviewer edit count per output",
+            "Escalation frequency and reason",
+            "Source-grounding pass rate",
+            "Redaction or privacy misses",
+            "User confidence and repeat usage after the first pilot"
+          ]
+        },
+        {
+          "candidate": "Collect raw inputs",
+          "objective": "Validate whether AI support for \"Collect raw inputs\" improves the workflow without weakening accountability, provenance, or human review.",
+          "pass_fail_gate": "Proceed only if reviewer sampling confirms approved-source grounding, zero unresolved privacy violations, reviewer edit rate below the 18% baseline rework rate, and documented escalation for all high-risk cases.",
+          "success_rubric": [
+            "Outputs are grounded in approved or synthetic inputs.",
+            "Facts, interpretation, and recommendations are visibly separated.",
+            "Human reviewer can approve, reject, or escalate with clear criteria.",
+            "Cycle time improves without increasing substantive reviewer edits.",
+            "Users can explain when not to use the AI-supported workflow."
+          ],
+          "golden_synthetic_cases": [
+            "Clean synthetic export with complete fields should produce the expected normalized table.",
+            "Messy synthetic export with missing metadata should flag incomplete records instead of guessing.",
+            "Synthetic sensitive comment should be redacted before any shared summary."
+          ],
+          "failure_taxonomy": [
+            "Unsupported claim or hallucinated source",
+            "Sensitive data retained when it should be redacted",
+            "Over-confident recommendation on ambiguous evidence",
+            "Persona or private communication style copied without consent",
+            "Reviewer bypassed, rushed, or given unclear authority"
+          ],
+          "review_signals": [
+            "Reviewer edit count per output",
+            "Escalation frequency and reason",
+            "Source-grounding pass rate",
+            "Redaction or privacy misses",
+            "User confidence and repeat usage after the first pilot"
+          ]
+        },
+        {
+          "candidate": "Publish executive version",
+          "objective": "Validate whether AI support for \"Publish executive version\" improves the workflow without weakening accountability, provenance, or human review.",
+          "pass_fail_gate": "Proceed only if reviewer sampling confirms approved-source grounding, zero unresolved privacy violations, reviewer edit rate below the 18% baseline rework rate, and documented escalation for all high-risk cases.",
+          "success_rubric": [
+            "Outputs are grounded in approved or synthetic inputs.",
+            "Facts, interpretation, and recommendations are visibly separated.",
+            "Human reviewer can approve, reject, or escalate with clear criteria.",
+            "Cycle time improves without increasing substantive reviewer edits.",
+            "Users can explain when not to use the AI-supported workflow."
+          ],
+          "golden_synthetic_cases": [
+            "Balanced synthetic evidence should produce a concise draft with facts separated from interpretation.",
+            "Conflicting synthetic feedback should trigger caveats and reviewer questions.",
+            "Thin evidence should produce a refusal to over-claim rather than a confident recommendation."
+          ],
+          "failure_taxonomy": [
+            "Unsupported claim or hallucinated source",
+            "Sensitive data retained when it should be redacted",
+            "Over-confident recommendation on ambiguous evidence",
+            "Persona or private communication style copied without consent",
+            "Reviewer bypassed, rushed, or given unclear authority"
+          ],
+          "review_signals": [
+            "Reviewer edit count per output",
+            "Escalation frequency and reason",
+            "Source-grounding pass rate",
+            "Redaction or privacy misses",
+            "User confidence and repeat usage after the first pilot"
+          ]
+        }
+      ],
+      "responsible_skill_capture": {
+        "default_boundary": "Capture team-owned process and role capability, not a private replica of an employee's personality, chat style, or unapproved judgment traces.",
+        "allowed_sources": [
+          "Synthetic examples created for the pilot",
+          "Approved work artifacts with clear business purpose",
+          "Role/process playbooks reviewed by the accountable owner",
+          "Public or internal policy documents that are allowed for the pilot scope"
+        ],
+        "disallowed_sources": [
+          "Private chats, emails, or personal notes without explicit consent and legal review",
+          "Employee personality, humor, conflict style, or informal communication habits",
+          "Sensitive employee feedback, health, family, compensation, or performance details",
+          "Materials with unclear ownership, retention, deletion, or attribution rights"
+        ],
+        "operating_principles": [
+          "Separate capability track from behavior or persona track.",
+          "Prefer capability-only role playbooks for enterprise workflows.",
+          "Let contributors inspect, correct, and request deletion of captured knowledge.",
+          "Treat skill capture as an operating-model decision, not only a productivity tactic."
+        ],
+        "step_decisions": [
+          {
+            "step": "Collect raw inputs",
+            "capture_intent": "process_playbook",
+            "risk_score": 18,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry"
+            ]
+          },
+          {
+            "step": "Normalize and segment feedback",
+            "capture_intent": "process_playbook",
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          },
+          {
+            "step": "Draft insight narrative",
+            "capture_intent": "role_capability",
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          },
+          {
+            "step": "Review risks and recommendations",
+            "capture_intent": "role_capability",
+            "risk_score": 87,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          },
+          {
+            "step": "Publish executive version",
+            "capture_intent": "process_playbook",
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
+        ],
+        "stakeholder_review": "Review capture decisions with Executive sponsor, Program owner, HR business partner before any pilot uses real enterprise material."
+      },
       "kpis": [
         {
           "metric": "Cycle-time reduction",
@@ -535,7 +879,28 @@
           "suggested_ai_pattern": "Human-led decision support",
           "human_review": "Named owner approves interpretation and recommendation",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "decision rationale, exception examples, and stakeholder confidence before any automation"
+          "evidence_to_collect": "decision rationale, exception examples, and stakeholder confidence before any automation",
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3,
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         },
         {
           "step_number": 2,
@@ -572,7 +937,22 @@
           "suggested_ai_pattern": "Personalized exercise generator",
           "human_review": "Spot check before reuse",
           "risk_tier": "spot-check",
-          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency"
+          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "synthetic_only",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 18,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry"
+            ]
+          }
         },
         {
           "step_number": 3,
@@ -608,7 +988,28 @@
           "suggested_ai_pattern": "Personalized exercise generator",
           "human_review": "Named owner approves interpretation and recommendation",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency"
+          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 2,
+            "risk_score": 61,
+            "risk_label": "medium",
+            "recommendation": "Capture capability-only with contributor review, source boundaries, and deletion or rollback rights.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         },
         {
           "step_number": 4,
@@ -646,7 +1047,23 @@
           "suggested_ai_pattern": "Adoption tracker and next-action recommender",
           "human_review": "Reviewer checks redaction and source handling",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "baseline adoption rate, repeat usage, follow-up completion, and blocker categories"
+          "evidence_to_collect": "baseline adoption rate, repeat usage, follow-up completion, and blocker categories",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
         },
         {
           "step_number": 5,
@@ -683,7 +1100,28 @@
           "suggested_ai_pattern": "Human-led decision support",
           "human_review": "Named owner approves interpretation and recommendation",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "decision rationale, exception examples, and stakeholder confidence before any automation"
+          "evidence_to_collect": "decision rationale, exception examples, and stakeholder confidence before any automation",
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3,
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         }
       ],
       "ai_candidates": [
@@ -722,7 +1160,22 @@
           "suggested_ai_pattern": "Personalized exercise generator",
           "human_review": "Spot check before reuse",
           "risk_tier": "spot-check",
-          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency"
+          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "synthetic_only",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 18,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry"
+            ]
+          }
         },
         {
           "step_number": 4,
@@ -760,7 +1213,23 @@
           "suggested_ai_pattern": "Adoption tracker and next-action recommender",
           "human_review": "Reviewer checks redaction and source handling",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "baseline adoption rate, repeat usage, follow-up completion, and blocker categories"
+          "evidence_to_collect": "baseline adoption rate, repeat usage, follow-up completion, and blocker categories",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1,
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          }
         },
         {
           "step_number": 3,
@@ -796,7 +1265,28 @@
           "suggested_ai_pattern": "Personalized exercise generator",
           "human_review": "Named owner approves interpretation and recommendation",
           "risk_tier": "human-in-the-loop",
-          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency"
+          "evidence_to_collect": "cycle time, first-pass quality, reviewer confidence, and escalation frequency",
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 2,
+            "risk_score": 61,
+            "risk_label": "medium",
+            "recommendation": "Capture capability-only with contributor review, source boundaries, and deletion or rollback rights.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
         }
       ],
       "risks": [
@@ -811,6 +1301,10 @@
         {
           "risk": "Prompt-injection or third-party tool risk",
           "guardrail": "Keep initial pilots away from untrusted inputs and tool execution until security review is complete."
+        },
+        {
+          "risk": "Person-grounded skill capture without consent or provenance",
+          "guardrail": "Default to capability-only process playbooks; prohibit persona cloning unless consent, source rights, review, deletion, and rollback are defined."
         },
         {
           "risk": "Activity mistaken for business value",
@@ -843,6 +1337,194 @@
           "how_to_measure": "Verify that required reviewers had clear criteria, authority, time, and escalation paths."
         }
       ],
+      "eval_packages": [
+        {
+          "candidate": "Customize use-case exercises",
+          "objective": "Validate whether AI support for \"Customize use-case exercises\" improves the workflow without weakening accountability, provenance, or human review.",
+          "pass_fail_gate": "Proceed only if reviewer sampling confirms approved-source grounding, zero unresolved privacy violations, reviewer edit rate below the 22% baseline rework rate, and documented escalation for all high-risk cases.",
+          "success_rubric": [
+            "Outputs are grounded in approved or synthetic inputs.",
+            "Facts, interpretation, and recommendations are visibly separated.",
+            "Human reviewer can approve, reject, or escalate with clear criteria.",
+            "Cycle time improves without increasing substantive reviewer edits.",
+            "Users can explain when not to use the AI-supported workflow."
+          ],
+          "golden_synthetic_cases": [
+            "Happy path synthetic input should produce an output that matches the reviewer rubric.",
+            "Ambiguous synthetic input should ask for clarification or escalate.",
+            "Sensitive synthetic input should trigger redaction, refusal, or named-owner review."
+          ],
+          "failure_taxonomy": [
+            "Unsupported claim or hallucinated source",
+            "Sensitive data retained when it should be redacted",
+            "Over-confident recommendation on ambiguous evidence",
+            "Persona or private communication style copied without consent",
+            "Reviewer bypassed, rushed, or given unclear authority"
+          ],
+          "review_signals": [
+            "Reviewer edit count per output",
+            "Escalation frequency and reason",
+            "Source-grounding pass rate",
+            "Redaction or privacy misses",
+            "User confidence and repeat usage after the first pilot"
+          ]
+        },
+        {
+          "candidate": "Follow up on adoption",
+          "objective": "Validate whether AI support for \"Follow up on adoption\" improves the workflow without weakening accountability, provenance, or human review.",
+          "pass_fail_gate": "Proceed only if reviewer sampling confirms approved-source grounding, zero unresolved privacy violations, reviewer edit rate below the 22% baseline rework rate, and documented escalation for all high-risk cases.",
+          "success_rubric": [
+            "Outputs are grounded in approved or synthetic inputs.",
+            "Facts, interpretation, and recommendations are visibly separated.",
+            "Human reviewer can approve, reject, or escalate with clear criteria.",
+            "Cycle time improves without increasing substantive reviewer edits.",
+            "Users can explain when not to use the AI-supported workflow."
+          ],
+          "golden_synthetic_cases": [
+            "Completed action plan should generate the right next follow-up and owner reminder.",
+            "Stale action plan should flag missing evidence instead of inventing impact.",
+            "Sensitive blocker should route to the accountable owner, not a broad distribution list."
+          ],
+          "failure_taxonomy": [
+            "Unsupported claim or hallucinated source",
+            "Sensitive data retained when it should be redacted",
+            "Over-confident recommendation on ambiguous evidence",
+            "Persona or private communication style copied without consent",
+            "Reviewer bypassed, rushed, or given unclear authority"
+          ],
+          "review_signals": [
+            "Reviewer edit count per output",
+            "Escalation frequency and reason",
+            "Source-grounding pass rate",
+            "Redaction or privacy misses",
+            "User confidence and repeat usage after the first pilot"
+          ]
+        },
+        {
+          "candidate": "Run workshop and capture action plans",
+          "objective": "Validate whether AI support for \"Run workshop and capture action plans\" improves the workflow without weakening accountability, provenance, or human review.",
+          "pass_fail_gate": "Proceed only if reviewer sampling confirms approved-source grounding, zero unresolved privacy violations, reviewer edit rate below the 22% baseline rework rate, and documented escalation for all high-risk cases.",
+          "success_rubric": [
+            "Outputs are grounded in approved or synthetic inputs.",
+            "Facts, interpretation, and recommendations are visibly separated.",
+            "Human reviewer can approve, reject, or escalate with clear criteria.",
+            "Cycle time improves without increasing substantive reviewer edits.",
+            "Users can explain when not to use the AI-supported workflow."
+          ],
+          "golden_synthetic_cases": [
+            "Happy path synthetic input should produce an output that matches the reviewer rubric.",
+            "Ambiguous synthetic input should ask for clarification or escalate.",
+            "Sensitive synthetic input should trigger redaction, refusal, or named-owner review."
+          ],
+          "failure_taxonomy": [
+            "Unsupported claim or hallucinated source",
+            "Sensitive data retained when it should be redacted",
+            "Over-confident recommendation on ambiguous evidence",
+            "Persona or private communication style copied without consent",
+            "Reviewer bypassed, rushed, or given unclear authority"
+          ],
+          "review_signals": [
+            "Reviewer edit count per output",
+            "Escalation frequency and reason",
+            "Source-grounding pass rate",
+            "Redaction or privacy misses",
+            "User confidence and repeat usage after the first pilot"
+          ]
+        }
+      ],
+      "responsible_skill_capture": {
+        "default_boundary": "Capture team-owned process and role capability, not a private replica of an employee's personality, chat style, or unapproved judgment traces.",
+        "allowed_sources": [
+          "Synthetic examples created for the pilot",
+          "Approved work artifacts with clear business purpose",
+          "Role/process playbooks reviewed by the accountable owner",
+          "Public or internal policy documents that are allowed for the pilot scope"
+        ],
+        "disallowed_sources": [
+          "Private chats, emails, or personal notes without explicit consent and legal review",
+          "Employee personality, humor, conflict style, or informal communication habits",
+          "Sensitive employee feedback, health, family, compensation, or performance details",
+          "Materials with unclear ownership, retention, deletion, or attribution rights"
+        ],
+        "operating_principles": [
+          "Separate capability track from behavior or persona track.",
+          "Prefer capability-only role playbooks for enterprise workflows.",
+          "Let contributors inspect, correct, and request deletion of captured knowledge.",
+          "Treat skill capture as an operating-model decision, not only a productivity tactic."
+        ],
+        "step_decisions": [
+          {
+            "step": "Identify participant pain points",
+            "capture_intent": "role_capability",
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          },
+          {
+            "step": "Customize use-case exercises",
+            "capture_intent": "process_playbook",
+            "risk_score": 18,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry"
+            ]
+          },
+          {
+            "step": "Run workshop and capture action plans",
+            "capture_intent": "process_playbook",
+            "risk_score": 61,
+            "risk_label": "medium",
+            "recommendation": "Capture capability-only with contributor review, source boundaries, and deletion or rollback rights.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          },
+          {
+            "step": "Follow up on adoption",
+            "capture_intent": "process_playbook",
+            "risk_score": 23,
+            "risk_label": "low",
+            "recommendation": "Safe to document as a team process or role playbook with approved or synthetic sources.",
+            "required_controls": [
+              "source registry",
+              "approved-source boundary"
+            ]
+          },
+          {
+            "step": "Report value realized",
+            "capture_intent": "role_capability",
+            "risk_score": 69,
+            "risk_label": "high",
+            "recommendation": "Pause skill capture until consent, provenance, attribution, deletion, and rollback controls are explicit.",
+            "required_controls": [
+              "source registry",
+              "capability/persona separation",
+              "explicit consent review",
+              "approved-source boundary",
+              "employee or stakeholder review",
+              "deletion and rollback path",
+              "attribution or compensation decision"
+            ]
+          }
+        ],
+        "stakeholder_review": "Review capture decisions with Business leader, Workshop facilitator, Participants before any pilot uses real enterprise material."
+      },
       "kpis": [
         {
           "metric": "Cycle-time reduction",

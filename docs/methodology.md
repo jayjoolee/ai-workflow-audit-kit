@@ -5,8 +5,10 @@ AI Workflow Audit Kit turns an enterprise workflow into five practical artifacts
 1. A workflow map
 2. Safe, sequenced AI pilot candidates
 3. Risk and guardrail recommendations
-4. KPI recommendations for value realization
-5. Adoption roadmap
+4. Responsible skill-capture boundaries
+5. Contextual eval package
+6. KPI recommendations for value realization
+7. Adoption roadmap
 
 The kit does not claim to estimate AI value with precision. Its job is to make the first customer or internal stakeholder conversation concrete enough to move from "AI ideas" to a pilot scope with human-review boundaries and measurable outcomes.
 
@@ -16,6 +18,8 @@ The kit does not claim to estimate AI value with precision. Its job is to make t
 - Separate automation potential from accountability boundaries.
 - Treat data sensitivity and human judgment as first-class design inputs.
 - Define evidence to collect before scaling a pilot.
+- Capture team-owned process knowledge without preserving private employee style.
+- Attach eval criteria to pilot candidates before expansion.
 - Use synthetic public examples and keep real enterprise facts private.
 
 ## Scoring Dimensions
@@ -86,6 +90,32 @@ Human review reduces risk only when reviewers have clear criteria, authority, ti
 
 The review level is not a guarantee of safety. It is a prompt to design the operating model before automating the work.
 
+## Responsible Skill Capture
+
+As AI agents become better at reusing work traces, workflow audit should ask not only "Can this step be automated?" but also "Whose knowledge is being captured, under what rights and review model?"
+
+This kit separates:
+
+- `process_playbook`: repeatable team-owned workflow steps
+- `role_capability`: review criteria, decision heuristics, and escalation patterns tied to a role
+- `persona_or_style`: private tone, informal chat habits, and identity-like behavior
+- `not_applicable`: no reusable skill capture planned
+
+The default enterprise posture is to capture process and role capability only. Persona or private-style capture should be blocked unless there is a separate, explicit, reviewed, and lawful basis. Even then, the artifact should remain inspectable, correctable, and removable.
+
+The skill-capture risk score considers:
+
+- capture intent
+- consent status
+- source boundary
+- ownership model
+- deletion or rollback path
+- attribution model
+- persona-style risk
+- judgment and sensitivity of the workflow step
+
+This is not a labor-law assessment. It is a practical operating-model gate that keeps workflow transformation from quietly becoming unapproved person-grounded capture.
+
 ## Evaluation Philosophy
 
 Generated recommendations should be treated as hypotheses. Before scaling any AI-supported workflow, collect evidence such as:
@@ -101,6 +131,8 @@ This mirrors the practical eval loop of specifying what good means, measuring ag
 
 Model benchmark performance does not prove workflow value. Pilot evaluation should be task-specific, context-specific, and tied to a business baseline.
 
+Each top candidate receives a contextual eval package with synthetic golden cases, failure taxonomy, review signals, and a pass/fail gate. The intent is to make the pilot reviewable before implementation details become expensive to change.
+
 ## Public Portfolio Safety
 
 This repository uses synthetic workflows only. For real client or employer work:
@@ -113,3 +145,5 @@ This repository uses synthetic workflows only. For real client or employer work:
 ## Research Notes
 
 See [`research-notes.md`](research-notes.md) for the sources that informed this methodology.
+
+For implementation templates, see [`responsible-skill-capture.md`](responsible-skill-capture.md) and [`eval-package.md`](eval-package.md).

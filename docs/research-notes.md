@@ -35,6 +35,8 @@ How this repo reflects it:
 Reference:
 
 - OpenAI, "How evals drive the next chapter in AI for businesses": https://openai.com/index/evals-drive-next-chapter-of-ai/
+- OpenAI, "Evaluation best practices": https://developers.openai.com/api/docs/guides/evaluation-best-practices
+- OpenAI, "Working with evals": https://developers.openai.com/api/docs/guides/evals
 
 ### McKinsey State Of AI 2025
 
@@ -81,6 +83,24 @@ Reference:
 - Microsoft, "Guidelines for Human-AI Interaction": https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
 - Google PAIR Guidebook: https://pair.withgoogle.com/guidebook/
 - "Towards Effective Human-in-the-Loop Assistive AI Agents": https://arxiv.org/html/2507.18374v1
+
+### Person-Grounded Skill Distillation And Responsible Capture
+
+Recent person-grounded skill work shows that human traces can be converted into inspectable, versioned AI skill artifacts. The important enterprise lesson is not "copy the person." It is that reusable AI capabilities need explicit source boundaries, correction paths, lifecycle state, and governance controls.
+
+How this repo reflects it:
+
+- workflow knowledge capture is scored separately from AI fit
+- capability and persona capture are treated as different risk categories
+- default recommendations favor process and role playbooks over private-style capture
+- eval packages include private-source and person-grounding failure modes
+- public examples remain synthetic and method-focused
+
+References:
+
+- "COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation": https://arxiv.org/html/2605.31264v1
+- colleague.skill repository: https://github.com/titanwings/colleague-skill
+- anti-distill example: https://github.com/leilei926524-tech/anti-distill/blob/master/prompts/diluter_general.md
 
 ### Security And Governance Orientation
 

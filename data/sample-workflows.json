@@ -45,7 +45,16 @@
           "time_hours": 4,
           "repeatability": 4,
           "human_judgment": 2,
-          "data_sensitivity": 3
+          "data_sensitivity": 3,
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "synthetic_only",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1
+          }
         },
         {
           "name": "Normalize and segment feedback",
@@ -57,7 +66,16 @@
           "time_hours": 5,
           "repeatability": 5,
           "human_judgment": 2,
-          "data_sensitivity": 3
+          "data_sensitivity": 3,
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1
+          }
         },
         {
           "name": "Draft insight narrative",
@@ -69,7 +87,16 @@
           "time_hours": 7,
           "repeatability": 3,
           "human_judgment": 4,
-          "data_sensitivity": 3
+          "data_sensitivity": 3,
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3
+          }
         },
         {
           "name": "Review risks and recommendations",
@@ -81,7 +108,16 @@
           "time_hours": 3,
           "repeatability": 2,
           "human_judgment": 5,
-          "data_sensitivity": 4
+          "data_sensitivity": 4,
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "mixed_or_unclear",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 4
+          }
         },
         {
           "name": "Publish executive version",
@@ -93,7 +129,16 @@
           "time_hours": 3,
           "repeatability": 4,
           "human_judgment": 3,
-          "data_sensitivity": 2
+          "data_sensitivity": 2,
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1
+          }
         }
       ]
     },
@@ -137,7 +182,16 @@
           "time_hours": 5,
           "repeatability": 3,
           "human_judgment": 4,
-          "data_sensitivity": 3
+          "data_sensitivity": 3,
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3
+          }
         },
         {
           "name": "Customize use-case exercises",
@@ -149,7 +203,16 @@
           "time_hours": 8,
           "repeatability": 4,
           "human_judgment": 3,
-          "data_sensitivity": 2
+          "data_sensitivity": 2,
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "synthetic_only",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1
+          }
         },
         {
           "name": "Run workshop and capture action plans",
@@ -161,7 +224,16 @@
           "time_hours": 8,
           "repeatability": 3,
           "human_judgment": 4,
-          "data_sensitivity": 2
+          "data_sensitivity": 2,
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 2
+          }
         },
         {
           "name": "Follow up on adoption",
@@ -173,7 +245,16 @@
           "time_hours": 10,
           "repeatability": 4,
           "human_judgment": 3,
-          "data_sensitivity": 3
+          "data_sensitivity": 3,
+          "skill_capture": {
+            "capture_intent": "process_playbook",
+            "consent_status": "approved",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "team_owned",
+            "deletion_or_rollback": "defined",
+            "attribution_model": "team_attribution",
+            "persona_style_risk": 1
+          }
         },
         {
           "name": "Report value realized",
@@ -185,7 +266,16 @@
           "time_hours": 4,
           "repeatability": 3,
           "human_judgment": 4,
-          "data_sensitivity": 3
+          "data_sensitivity": 3,
+          "skill_capture": {
+            "capture_intent": "role_capability",
+            "consent_status": "needs_review",
+            "source_boundary": "approved_work_artifacts",
+            "ownership_model": "employee_review_required",
+            "deletion_or_rollback": "needs_definition",
+            "attribution_model": "undefined",
+            "persona_style_risk": 3
+          }
         }
       ]
     }

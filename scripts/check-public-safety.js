@@ -10,7 +10,12 @@ const blockedPatterns = [
   /\brefresh[_-]?token\b/i,
   /\bPRIVATE KEY\b/,
   /\bBEGIN OPENSSH PRIVATE KEY\b/,
-  /\bBEGIN RSA PRIVATE KEY\b/
+  /\bBEGIN RSA PRIVATE KEY\b/,
+  /\bclone a coworker\b/i,
+  /\bimpersonate a coworker\b/i,
+  /\bbuild a digital employee\b/i,
+  /\breplace an employee with an AI version\b/i,
+  /\bcopy an employee'?s private communication style\b/i
 ];
 
 const ignoreDirs = new Set([".git", "node_modules", "dist", "coverage"]);

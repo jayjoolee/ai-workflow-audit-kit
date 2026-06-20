@@ -82,6 +82,8 @@ test("renders a markdown report with workflow map and KPI sections", () => {
   const markdown = renderMarkdown(report);
   assert.match(markdown, /Workflow Map/);
   assert.match(markdown, /KPI Recommendations/);
+  assert.match(markdown, /Responsible Skill Capture Protocol/);
+  assert.match(markdown, /Contextual Eval Package/);
 });
 
 test("validates required workflow fields before auditing", () => {
@@ -226,4 +228,76 @@ test("public-safety scan ignores its own generic denylist", () => {
   const result = spawnSync("npm", ["run", "check:public"], { encoding: "utf8" });
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /passed/i);
+});
+
+test("flags unapproved persona capture as high skill-capture risk", () => {
+  const result = auditStep({
+    name: "Capture senior reviewer style",
+    owner: "Program owner",
+    inputs: ["Private chat excerpts", "Review comments"],
+    tools: ["Docs"],
+    pain_points: ["Reviewer is hard to replace", "Tone is subtle"],
+    frequency: "monthly",
+    time_hours: 4,
+    repeatability: 3,
+    human_judgment: 5,
+    data_sensitivity: 5,
+    skill_capture: {
+      capture_intent: "persona_or_style",
+      consent_status: "prohibited",
+      source_boundary: "private_communications",
+      ownership_model: "unclear",
+      deletion_or_rollback: "needs_definition",
+      attribution_model: "undefined",
+      persona_style_risk: 5
+    }
+  }, 0);
+
+  assert.equal(result.skill_capture.risk_label, "high");
+  assert.match(result.skill_capture.recommendation, /Do not capture/i);
+  assert.match(result.skill_capture.required_controls.join(" "), /persona capture prohibition/i);
+});
+
+test("adds eval packages and responsible capture decisions to audit output", () => {
+  const report = auditProgram({
+    context: {
+      organization: "Synthetic team",
+      scope: "One workflow",
+      note: "No company data."
+    },
+    workflows: [
+      {
+        id: "demo",
+        name: "Demo Workflow",
+        business_goal: "Reduce manual reporting time.",
+        current_baseline: {
+          cycle_time_hours: 10,
+          handoffs: 2,
+          rework_rate_percent: 10,
+          stakeholder_satisfaction: 4
+        },
+        stakeholders: [{ role: "Sponsor", need: "Clear output" }],
+        constraints: ["Human approval required"],
+        current_steps: [
+          {
+            name: "Normalize recurring survey exports",
+            owner: "Owner",
+            inputs: ["Notes"],
+            tools: ["Docs"],
+            pain_points: ["Manual cleaning", "Repeated grouping logic"],
+            frequency: "weekly",
+            time_hours: 4,
+            repeatability: 5,
+            human_judgment: 2,
+            data_sensitivity: 2
+          }
+        ]
+      }
+    ]
+  });
+
+  const audit = report.audits[0];
+  assert.ok(audit.eval_packages.length > 0);
+  assert.match(audit.eval_packages[0].pass_fail_gate, /approved-source grounding/i);
+  assert.equal(audit.responsible_skill_capture.step_decisions.length, 1);
 });

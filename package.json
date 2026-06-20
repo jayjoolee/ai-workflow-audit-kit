@@ -1,7 +1,7 @@
 {
   "name": "ai-workflow-audit-kit",
   "version": "0.1.0",
-  "description": "A lightweight toolkit for mapping enterprise workflows into AI use cases, risks, and adoption KPIs.",
+  "description": "A public-safe toolkit for mapping enterprise workflows into AI pilots, responsible skill-capture boundaries, eval packages, and adoption KPIs.",
   "type": "module",
   "private": true,
   "bin": {
@@ -10,7 +10,9 @@
   "scripts": {
     "audit": "node src/index.js data/sample-workflows.json examples/sample-audit.md --generated-at 2026-06-20T00:00:00.000Z",
     "audit:json": "node src/index.js data/sample-workflows.json examples/sample-audit.json --format json --generated-at 2026-06-20T00:00:00.000Z",
+    "check:deterministic": "node scripts/check-deterministic-output.js",
     "check:public": "node scripts/check-public-safety.js",
+    "eval": "node scripts/run-eval.js",
     "test": "node --test"
   },
   "keywords": [
