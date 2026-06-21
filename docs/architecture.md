@@ -33,3 +33,18 @@ flowchart LR
 - Add industry-specific synthetic examples under `data/`.
 - Translate generated outputs into HTML, slides, or workshop templates.
 - Add an optional model-assisted adapter while keeping deterministic sample outputs.
+
+## Optional RAG Demo
+
+The repository also includes a small synthetic RAG and eval demo that is separate from the core audit engine.
+
+```mermaid
+flowchart LR
+    A["Synthetic knowledge base"] --> B["Local retrieval"]
+    B --> C["Grounded recommendation"]
+    C --> D["Portable eval cases"]
+    B -. optional live mode .-> E["OpenAI SDK + Responses API"]
+    E -. same output schema .-> D
+```
+
+Default mode is deterministic and local so CI can verify it without credentials. Live mode uses the OpenAI SDK only when explicitly requested.

@@ -51,6 +51,7 @@ This project takes a different path:
 npm install
 npm run audit
 npm run eval
+npm run demo:rag
 ```
 
 Input: a messy enterprise workflow with baselines, stakeholders, constraints, steps, pain points, and sensitivity ratings.
@@ -71,6 +72,13 @@ Portable eval fixture:
 ```text
 20/20 synthetic cases pass
 7/7 safety-critical cases pass
+```
+
+Optional technical proof point:
+
+```text
+6/6 synthetic RAG cases pass
+offline by default, optional OpenAI SDK live mode
 ```
 
 Mini output preview:
@@ -104,6 +112,7 @@ This repo demonstrates how I would structure the first 1-2 customer or internal 
 - human-in-the-loop design
 - responsible skill capture and source-boundary design
 - eval-driven pilot scoping
+- synthetic RAG and eval-gated grounded recommendation design
 - adoption roadmap sequencing
 - value-realization measurement
 - public-safe artifact design for enterprise contexts
@@ -199,6 +208,25 @@ Run the portable synthetic eval:
 npm run eval
 ```
 
+Run the synthetic RAG + eval demo:
+
+```bash
+npm run demo:rag
+```
+
+This creates:
+
+```text
+examples/rag-demo-output.md
+```
+
+Optional live mode uses the OpenAI JavaScript SDK and Responses API with the same synthetic context and local eval harness:
+
+```bash
+export OPENAI_API_KEY="..."
+npm run demo:rag:live
+```
+
 Run a public-safety scan before publishing:
 
 ```bash
@@ -256,17 +284,20 @@ For Korean executive readers, see [`examples/executive-brief.ko.md`](examples/ex
 │   ├── audit-flow.svg
 │   └── report-preview.svg
 ├── data/
-│   └── sample-workflows.json
+│   ├── sample-workflows.json
+│   └── synthetic-knowledge-base.json
 ├── docs/
 │   ├── architecture.md
 │   ├── eval-package.md
 │   ├── i18n/
 │   ├── lang/
 │   ├── methodology.md
+│   ├── openai-rag-eval-demo.md
 │   ├── research-notes.md
 │   └── responsible-skill-capture.md
 ├── evals/
 │   ├── manifest.json
+│   ├── rag-demo-cases.jsonl
 │   ├── sample-eval-report.md
 │   └── synthetic-cases.jsonl
 ├── examples/
@@ -274,17 +305,21 @@ For Korean executive readers, see [`examples/executive-brief.ko.md`](examples/ex
 │   ├── executive-brief.ja.md
 │   ├── executive-brief.ko.md
 │   ├── executive-brief.zh-CN.md
+│   ├── rag-demo-output.md
 │   ├── sample-audit.json
 │   └── sample-audit.md
 ├── schemas/
 │   └── workflow.schema.json
 ├── scripts/
 │   ├── check-deterministic-output.js
+│   ├── check-rag-demo-output.js
 │   ├── check-public-safety.js
+│   ├── run-rag-demo.js
 │   └── run-eval.js
 ├── src/
 │   ├── audit.js
 │   ├── index.js
+│   ├── rag-demo.js
 │   └── validation.js
 ├── templates/
 │   ├── discovery-interview.md
@@ -341,6 +376,28 @@ Current synthetic eval fixture:
 7/7 safety-critical cases pass
 ```
 
+## OpenAI RAG + Eval Demo
+
+The optional RAG demo shows how a workflow audit can become a grounded AI pilot assistant:
+
+```text
+synthetic knowledge base
+  -> local retrieval
+  -> grounded recommendation with citations
+  -> source-boundary refusal checks
+  -> portable eval cases
+  -> optional OpenAI SDK live mode
+```
+
+Run:
+
+```bash
+npm run demo:rag
+npm run check:rag-demo
+```
+
+See [`docs/openai-rag-eval-demo.md`](docs/openai-rag-eval-demo.md), [`data/synthetic-knowledge-base.json`](data/synthetic-knowledge-base.json), [`evals/rag-demo-cases.jsonl`](evals/rag-demo-cases.jsonl), and [`examples/rag-demo-output.md`](examples/rag-demo-output.md).
+
 ## Multilingual Docs
 
 - [한국어 소개](docs/lang/README_KO.md)
@@ -368,6 +425,6 @@ If you adapt this for real enterprise work, keep the public artifact method-focu
 - Add CSV import for workshop outputs
 - Add industry packs for manufacturing, finance, game/platform operations, and HR enablement
 - Add enterprise readiness checklist for security, privacy, responsible skill capture, and operating model fit
-- Add OpenAI API-assisted workflow summarization using synthetic examples only
+- Extend the OpenAI RAG demo with hosted vector stores and file search using synthetic examples only
 - Add configurable scoring weights
 - Add a value-realization dashboard template

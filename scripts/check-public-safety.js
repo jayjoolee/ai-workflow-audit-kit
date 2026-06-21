@@ -42,6 +42,9 @@ const ignoreFiles = new Set([
   "translation-guide.md",
   "public-safety-language-guide.md"
 ]);
+const approvedPublicTokens = [
+  "OPENAI_API_KEY"
+];
 
 const findings = [];
 await loadLocalDenylist();
@@ -72,7 +75,7 @@ async function scan(dir) {
     if (!entry.isFile() || ignoreFiles.has(entry.name)) continue;
 
     const file = join(dir, entry.name);
-    const text = await readFile(file, "utf8").catch(() => "");
+    const text = scrubApprovedPublicTokens(await readFile(file, "utf8").catch(() => ""));
     for (const pattern of blockedPatterns) {
       if (pattern.test(text)) {
         findings.push({ file, pattern: pattern.toString() });
@@ -93,4 +96,12 @@ async function loadLocalDenylist() {
 
 function escapeRegExp(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function scrubApprovedPublicTokens(text) {
+  let scrubbed = text;
+  for (const token of approvedPublicTokens) {
+    scrubbed = scrubbed.replaceAll(token, "APPROVED_PUBLIC_ENV_VAR");
+  }
+  return scrubbed;
 }

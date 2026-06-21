@@ -28,6 +28,9 @@ jobs:
       - name: Generate deterministic examples
         run: npm run check:deterministic
 
+      - name: Check RAG demo output
+        run: npm run check:rag-demo
+
       - name: Portable eval
         run: npm run eval
 

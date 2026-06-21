@@ -12,6 +12,7 @@
 npm install
 npm run audit
 npm run eval
+npm run demo:rag
 ```
 
 ## 핵심 메시지
@@ -28,6 +29,7 @@ npm run eval
 - Contextual Eval Package
 - KPI Recommendations
 - Adoption Roadmap
+- Synthetic RAG + Eval Demo
 
 ## 더 보기
 
@@ -35,3 +37,4 @@ npm run eval
 - [한국어 Executive Brief](examples/executive-brief.ko.md)
 - [Responsible Skill Capture Protocol](docs/responsible-skill-capture.md)
 - [Contextual Eval Package](docs/eval-package.md)
+- [OpenAI RAG + Eval Demo](docs/openai-rag-eval-demo.md)

@@ -11,7 +11,10 @@
     "audit": "node src/index.js data/sample-workflows.json examples/sample-audit.md --generated-at 2026-06-20T00:00:00.000Z",
     "audit:json": "node src/index.js data/sample-workflows.json examples/sample-audit.json --format json --generated-at 2026-06-20T00:00:00.000Z",
     "check:deterministic": "node scripts/check-deterministic-output.js",
+    "check:rag-demo": "node scripts/check-rag-demo-output.js",
     "check:public": "node scripts/check-public-safety.js",
+    "demo:rag": "node scripts/run-rag-demo.js --output examples/rag-demo-output.md",
+    "demo:rag:live": "node scripts/run-rag-demo.js --live --output examples/rag-demo-output.live.md",
     "eval": "node scripts/run-eval.js",
     "test": "node --test"
   },
@@ -28,6 +31,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "ajv": "^8.20.0"
+    "ajv": "^8.20.0",
+    "openai": "^6.44.0"
   }
 }
